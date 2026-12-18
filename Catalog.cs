@@ -9,6 +9,12 @@ public static class Catalog
         return new Item("Малое зелье", Item.Potion, 8, 5);
     }
 
+    // Большое зелье: вид зелье, лечит 15 HP, цена 9 золотых.
+    public static Item LargePotion()
+    {
+        return new Item("Большое зелье", Item.Potion, 15, 9);
+    }
+
     public static Item Sword()
     {
         return new Item("Меч", Item.Weapon, 3, 12);
