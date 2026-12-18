@@ -30,6 +30,7 @@ public static class Levels
             Catalog.Rat(3, 3),
             Catalog.Goblin(6, 1),
             Catalog.Skeleton(8, 7),
+            Catalog.Troll(4, 5),
         };
     }
 

@@ -26,6 +26,12 @@ public static class Catalog
         return new Monster("Крыса", 'r', 6, 2, 0, 4, x, y);
     }
 
+    // Тролль: символ 'T', 18 HP, атака 5, броня 1, награда 12 золотых.
+    public static Monster Troll(int x, int y)
+    {
+        return new Monster("Тролль", 'T', 18, 5, 1, 12, x, y);
+    }
+
     public static Monster Goblin(int x, int y)
     {
         return new Monster("Гоблин", 'g', 9, 3, 0, 8, x, y);
