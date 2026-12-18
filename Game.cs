@@ -10,6 +10,7 @@ public class Game
     public Shop Shop { get; }
     public int Turn { get; private set; }       // сколько ходов сделано
     public bool IsWon { get; private set; }     // игрок дошёл до выхода
+    public int Kills { get; private set; }      // сколько монстров убито
 
     // Игра закончена: победа или игрок погиб.
     public bool IsOver => IsWon || !Player.IsAlive;
@@ -51,6 +52,7 @@ public class Game
             default: return "Неизвестная команда. Введите help.";
         }
 
+        int aliveBefore = CountAliveMonsters();
         Turn++;
 
         if (!IsWon)
@@ -59,6 +61,10 @@ public class Game
             if (attacks != "")
                 message += " " + attacks;
         }
+
+        int aliveAfter = CountAliveMonsters();
+        if (aliveAfter < aliveBefore)
+            Kills += aliveBefore - aliveAfter;
 
         if (!Player.IsAlive)
             message += " Вы погибли.";
@@ -118,6 +124,18 @@ public class Game
                 return loot;
         }
         return null;
+    }
+
+    // Считает количество живых монстров на уровне.
+    private int CountAliveMonsters()
+    {
+        int count = 0;
+        for (int i = 0; i < Monsters.Length; i++)
+        {
+            if (Monsters[i].IsAlive)
+                count++;
+        }
+        return count;
     }
 
     // Игрок дошёл до выхода.
