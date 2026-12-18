@@ -148,9 +148,9 @@ y = 9   ##########
 
 | Задача | Какие файлы изменили | Что добавили: класс, метод, свойство, строка |
 |---|---|---|
-| 1. Тролль | | |
-| 2. Большое зелье | | |
-| 3. Счётчик убитых монстров | | |
+| 1. Тролль | Catalog.cs, Levels.cs| Catalog.Troll, строка Catalog.Troll(4, 5) в Levels.CreateMonsters|
+| 2. Большое зелье |Catalog.cs, Levels.cs |Catalog.LargePotion, строка Catalog.LargePotion() в Levels.CreateGoods |
+| 3. Счётчик убитых монстров |Game.cs, Renderer.cs | Свойство Kills, CountAliveMonsters, учёт в Execute, дописка | Убито  в Status|
 
 ## Как выполнить
 

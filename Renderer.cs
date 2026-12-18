@@ -56,6 +56,7 @@ public static class Renderer
                " | Атака " + player.Attack +
                " | Золото " + player.Gold +
                " | Ход " + game.Turn;
+               " | Убито " + game.Kills;
     }
 
     // Содержимое сумки (команда i).
